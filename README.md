@@ -55,7 +55,7 @@ This project has backend and frontend folder and the MongoDB databases.
    For Windows: The command line will display a series of service information, for example, that the server is running on localhost on port `27017`.
 
 ### Steps to run the project:
-1. Clone our project with the command `git clone https://github.com/AciaKr/it-storm-site.gitёёёёёёёёёёёёёё`
+1. Clone our project with the command `git clone https://github.com/AciaKr/it-storm-site.git`
 2. Go to the *backend folder* by executing `cd backend`
 3. Install all dependencies by running `npm i`
 4. Run `npm install -g migrate-mongo`
