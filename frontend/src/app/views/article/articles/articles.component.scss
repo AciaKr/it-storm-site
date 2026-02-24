@@ -1,0 +1,183 @@
+@use '../../../../assets/styles/variables' as var;
+@use '../../../../assets/styles/mixins' as mixins;
+
+.articles {
+  margin: 80px 0 120px;
+
+  .container {
+
+    .articles-title {
+      margin-bottom: 40px;
+    }
+
+    .articles-head {
+      display: flex;
+      justify-content: space-between;
+
+      .articles-applied-filters {
+        display: flex;
+        flex-wrap: wrap;
+
+        .articles-applied-filter {
+          box-sizing: border-box;
+          padding: 8px 20px;
+          display: flex;
+          align-items: center;
+          border: 1px solid var.$brand-text-color;
+          border-radius: 5px;
+          font-size: 16px;
+          color: var.$brand-text-color;
+          margin: 0 20px 20px 0;
+
+          a {
+            cursor: pointer;
+            text-decoration: none;
+            display: flex;
+            margin-left: 8px;
+          }
+        }
+      }
+
+      .articles-filters {
+        width: 148px;
+        min-width: 148px;
+        box-sizing: border-box;
+        position: relative;
+        font-size: 16px;
+        cursor: pointer;
+        margin-bottom: 24px;
+
+        .articles-filters-head {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          font-size: 16px;
+          color: var.$second-text-color;
+
+          span {
+            margin-right: 8px;
+          }
+        }
+
+        .articles-filters-body {
+          box-sizing: border-box;
+          position: absolute;
+          width: 100%;
+          z-index: 1000;
+          padding: 12px 23px;
+          display: none;
+          background: #FFFFFF;
+          border: 2px solid var.$background-color;
+          border-radius: 0 0 5px 5px;
+          color: #BEBEBE;
+
+          .articles-filters-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            cursor: pointer;
+
+            .articles-filters-item-icon {
+              font-size: 24px;
+              line-height: 130%;
+            }
+
+            &:last-child {
+              margin-bottom: 0;
+            }
+
+            &.active {
+              color: var.$second-text-color;
+            }
+          }
+        }
+
+        &.open {
+          width: 257px;
+          min-width: 257px;
+          margin-bottom: 0;
+
+          .articles-filters-head {
+            background: var.$background-color;
+            border-radius: 5px 5px 0 0;
+            padding: 12px 23px;
+
+            .articles-filters-icon {
+              transform: rotateX(180deg);
+            }
+          }
+
+          .articles-filters-body {
+            display: block;
+          }
+        }
+      }
+    }
+
+    .articles-layout {
+      .articles-items {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px 24px;
+      }
+
+      .articles-text-warning {
+        width: 100%;
+      }
+    }
+
+    .pagination {
+      margin-top: 79px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .pagination-arrow {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        svg.pagination-arrow-previous {
+          transform: rotate(90deg);
+        }
+
+        svg.pagination-arrow-next {
+          transform: rotate(-90deg);
+        }
+
+        &.disabled {
+          cursor: not-allowed;
+        }
+      }
+
+      .pagination-pages {
+        margin: 0 30px;
+        display: flex;
+        align-items: center;
+
+        a.pagination-page {
+          text-decoration: none;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 32px;
+          height: 46px;
+          margin-right: 20px;
+          font-size: 20px;
+          color: var.$second-text-color;
+
+          &.active {
+            color: var.$background-color;
+          }
+
+          &:last-child {
+            margin-right: 0;
+          }
+        }
+      }
+    }
+  }
+}

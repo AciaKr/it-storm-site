@@ -1,0 +1,126 @@
+@use '../../../../assets/styles/variables' as var;
+@use '../../../../assets/styles/mixins' as mixins;
+
+.detail {
+  margin: 80px 0 120px;
+
+  .container {
+    .detail-breadcrumbs {
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 130%;
+      color: var.$background-color;
+      margin-bottom: 60px;
+
+      .detail-breadcrumbs-link {
+        font-size: 16px;
+        text-decoration: none;
+        color: var.$background-color;
+        margin-right: 8px;
+      }
+
+      span {
+        font-weight: 500;
+        font-size: 16px;
+        color: var.$brand-text-color;
+        margin-left: 8px;
+      }
+    }
+
+    .detail-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 60px;
+
+      .detail-head-preview {
+        max-width: 607px;
+
+        .detail-title {
+          margin-bottom: 40px;
+        }
+
+        .detail-description {
+          font-size: 20px;
+          line-height: 130%;
+          color: var.$brand-text-color;
+        }
+      }
+
+      .detail-head-image {
+        width: 527px;
+        height: 320px;
+        border-radius: 5px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+    }
+
+    .detail-body {
+      margin-top: 60px;
+      display: flex;
+      justify-content: space-between;
+      gap: 130px;
+
+      .detail-body-info {
+
+        .detail-body-info-text {
+          margin-bottom: 60px;
+
+          h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-style: normal;
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 130%;
+            color: var.$brand-text-color;
+          }
+
+          p {
+            margin: 20px 0!important;
+          }
+        }
+
+        .detail-body-info-extra {
+          .detail-social {
+            display: flex;
+            align-items: center;
+            margin-bottom: 60px;
+
+            .detail-social-text {
+              font-weight: 500;
+              color: var.$brand-text-color;
+              margin-right: 20px;
+            }
+
+            .detail-social-icons {
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              width: 87px;
+            }
+          }
+        }
+      }
+
+      .detail-body-inner {
+        .related-articles {
+          margin: 60px 0;
+
+          .related-articles-title {
+            @include mixins.head-lora-26;
+            margin-bottom: 20px;
+          }
+
+          .related-articles-items {
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+          }
+        }
+      }
+    }
+  }
+}

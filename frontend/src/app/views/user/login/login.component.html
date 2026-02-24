@@ -1,0 +1,68 @@
+<section class="login" [formGroup]="formLogin">
+  <div class="container">
+    <div class="auth-form">
+      <h1 class="title auth-title">
+        Войти в личный кабинет
+      </h1>
+      <div class="auth-inputs">
+        <div class="auth-input">
+          <input type="email" class="input"
+                 [ngStyle]="{'border-color': formLogin.get('email')?.invalid
+                 && (formLogin.get('email')?.dirty || formLogin.get('email')?.touched)
+                 ? 'red' : ''}"
+                 formControlName="email" placeholder="Электронная почта">
+          <div *ngIf="formLogin.get('email')?.invalid && (formLogin.get('email')?.touched || formLogin.get('email')?.dirty)" class="text-danger">
+            <div *ngIf="formLogin.get('email')?.errors?.['required']">
+              Не указан email
+            </div>
+            <div *ngIf="formLogin.get('email')?.errors?.['email']">
+              Поле должно содержать корректный email
+            </div>
+          </div>
+        </div>
+        <div class="auth-input">
+          <div class="input-block">
+            <input class="input"
+                   [type]="hidePassword ? 'password' : 'text'"
+                   [ngStyle]="{'border-color': formLogin.get('password')?.invalid
+                 && (formLogin.get('password')?.dirty || formLogin.get('password')?.touched)
+                 ? 'red' : ''}"
+                   formControlName="password" placeholder="Пароль">
+            <button
+              class="button button-hidePassword"
+              type="button"
+              (click)="hidePassword = !hidePassword"
+              [attr.aria-label]="hidePassword ? 'Показать пароль' : 'Скрыть пароль'"
+              [matTooltip]="hidePassword ? 'Показать пароль' : 'Скрыть пароль'"
+            >
+              <mat-icon>{{ hidePassword ? 'visibility_off' : 'visibility' }}</mat-icon>
+            </button>
+          </div>
+          <div *ngIf="formLogin.get('password')?.invalid && (formLogin.get('password')?.touched || formLogin.get('password')?.dirty)" class="text-danger">
+            <div *ngIf="formLogin.get('password')?.errors?.['required']">
+              Не указан пароль
+            </div>
+            <div *ngIf="formLogin.get('password')?.errors?.['pattern']">
+              Не менее 8 символов. <br>
+              Минимум 1 буква в верхнем регистре и минимум 1 цифра
+            </div>
+          </div>
+        </div>
+        <div class="auth-checkbox">
+          <input type="checkbox" id="remember" formControlName="rememberMe">
+          <label for="remember">Запомнить меня</label>
+        </div>
+      </div>
+      <div class="auth-button">
+        <button class="button" [disabled]="formLogin.invalid" (click)="login()">Войти</button>
+      </div>
+      <div class="auth-link">
+        Нет аккаунта? <a routerLink="/signup">Пройдите регистрацию</a>
+      </div>
+    </div>
+    <div class="page-image">
+      <img src="/assets/images/pages/image-login.png" alt="Girl-image">
+    </div>
+  </div>
+</section>
+

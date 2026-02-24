@@ -1,0 +1,20 @@
+@use '../../../../assets/styles/variables' as var;
+@use '../../../../assets/styles/mixins' as mixins;
+@use '../../../../assets/styles/auth-form';
+
+.signup {
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .page-image {
+      margin : 0 26px;
+
+      img {
+        vertical-align: bottom;
+      }
+    }
+  }
+}

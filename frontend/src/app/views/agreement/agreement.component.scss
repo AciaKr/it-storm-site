@@ -1,0 +1,24 @@
+@use '../../../assets/styles/mixins' as mixins;
+
+.agreement {
+  margin: 120px 0;
+
+  .container {
+    .agreement-title {
+      text-align: center;
+    }
+
+    .agreement-subtitle {
+      @include mixins.head-lora-26;
+      margin-top: 60px;
+    }
+
+    h3 {
+      margin-top: 40px;
+    }
+
+    p {
+      text-align: justify;
+    }
+  }
+}

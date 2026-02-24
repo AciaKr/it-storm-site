@@ -1,0 +1,59 @@
+@use '../../../../../assets/styles/variables' as var;
+@use '../../../../../assets/styles/mixins' as mixins;
+
+.comments-list {
+  .comments-list-description {
+    p {
+      margin: 20px 0 0 0;
+
+      a {
+        color: var.$brand-text-color;
+        text-decoration: none;
+      }
+    }
+  }
+
+  .comments-list-input {
+    max-width: 818px;
+
+    textarea {
+      width: 818px;
+      height: 248px;
+      margin: 40px 0 20px;
+      box-sizing: border-box;
+      padding: 20px;
+      border: 2px solid var.$brand-text-color;
+      border-radius: 3px;
+
+      &::placeholder {
+        color: #A8ABA7;
+      }
+    }
+
+    .button-comments {
+      width: 422px;
+      padding: 15px 40px;
+    }
+  }
+
+  .comments-list-items {
+    margin: 60px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .comments-list-link {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 130%;
+    color: var.$brand-text-color;
+    cursor: pointer;
+
+    span {
+      margin-right: 10px;
+    }
+  }
+}

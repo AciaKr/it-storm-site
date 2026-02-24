@@ -1,0 +1,74 @@
+@use '../../../../assets/styles/variables' as var;
+
+.comment-card {
+  .comment-card-head {
+    display: flex;
+
+    .comment-card-head-avatar {
+      box-sizing: border-box;
+      text-align: center;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 2px solid var.$brand-text-color;
+      background-color: var.$background-color;
+      margin-right: 26px;
+
+      img {
+        width: 58px;
+        height: 58px;
+      }
+    }
+
+    .comment-card-head-info {
+      .comment-card-head-info-name {
+        font-weight: 600;
+        font-size: 18px;
+        color: var.$brand-text-color;
+      }
+
+      .comment-card-head-info-date {
+        margin-top: 10px;
+        font-weight: 600;
+        font-size: 14px;
+        color: #BEBEBE;
+      }
+    }
+  }
+
+  .comment-card-text {
+    margin-top: 15px;
+    margin-bottom: 39px;
+    font-size: 14px;
+    line-height: 140%;
+  }
+
+  .comment-card-footer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    .comment-card-footer-action {
+      display: flex;
+      align-items: center;
+
+      span {
+        margin-right: 3px;
+        margin-top: 2px;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 140%;
+        color: #071739;
+      }
+
+      .comment-card-footer-icon svg {
+        display: block;
+        cursor: pointer;
+
+        &.icon-dislike {
+          transform: rotate(-180deg);
+        }
+      }
+    }
+  }
+}

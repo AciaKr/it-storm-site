@@ -1,0 +1,112 @@
+@use '../../../../assets/styles/variables' as var;
+
+footer.footer {
+  padding-top: 40px;
+  padding-bottom: 54px;
+  background-color: var.$background-color;
+
+  .container {
+    .footer-navigation {
+      margin-bottom: 40px;
+      display: flex;
+      align-items: center;
+
+      a.logo {
+        margin-right: 40px;
+
+        img {
+          width: 85px;
+          height: 47px;
+        }
+      }
+
+      .footer-menu {
+        nav ul {
+          margin: 0;
+          padding: 0;
+          display: flex;
+
+          li {
+            margin-right: 20px;
+            list-style: none;
+
+            a {
+              font-size: 16px;
+              color: var.$second-text-color;
+              cursor: pointer;
+              text-decoration: none;
+
+              &:hover,
+              &.active {
+                color: var.$brand-text-color;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .footer-contact {
+      display: flex;
+      align-items: baseline;
+      gap: 60px;
+
+      .footer-contact-head {
+        font-family: 'Montserrat', sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        color: var.$brand-text-color;
+        margin-bottom: 10px;
+      }
+
+      .footer-contact-info {
+        font-size: 16px;
+        line-height: 130%;
+        color: var.$second-text-color;
+        text-decoration: none;
+
+        .footer-social-icon {
+          display: flex;
+          align-items: center;
+          margin-top: 5px;
+
+          a {
+            margin-right: 12px;
+          }
+        }
+      }
+
+      .footer-contact-address {
+         max-width: 253px;
+      }
+
+      .footer-contact-email {
+        .footer-contact-info {
+          font-size: 14px;
+        }
+      }
+
+      .footer-contact-phone {
+        display: flex;
+        flex-direction: column;
+
+        .footer-contact-button {
+          width: 153px;
+          height: 36px;
+          font-weight: 500;
+          font-size: 12px;
+          margin-top: 10px;
+        }
+      }
+    }
+
+    .footer-copyright {
+      font-size: 16px;
+      color: var.$brand-text-color;
+      margin-top: 6px;
+    }
+  }
+}
+
+

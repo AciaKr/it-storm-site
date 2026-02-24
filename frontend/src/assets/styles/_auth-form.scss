@@ -1,0 +1,77 @@
+@use '../../assets/styles/variables' as var;
+@use '../../assets/styles/mixins' as mixins;
+
+.auth-form {
+  margin: 120px 0;
+
+  .auth-inputs {
+    margin: 40px 0;
+    max-width: 422px;
+
+    .auth-input {
+      margin-bottom: 5px;
+
+      .input-block {
+        position: relative;
+
+        .button.button-hidePassword {
+          position: absolute;
+          right: 0;
+          top: calc(50% - 23px);
+          background: transparent;
+          color: var.$brand-text-color;
+        }
+      }
+
+      input {
+        width: 422px;
+      }
+
+      .text-danger {
+        color: red;
+        font-size: 12px;
+      }
+    }
+
+    .auth-checkbox {
+      padding-top: 5px;
+      width: 422px;
+      display: flex;
+      align-items: baseline;
+
+      input {
+        margin: 0;
+      }
+
+      label {
+        font-size: 14px;
+        line-height: 130%;
+        color: var.$second-text-color;
+        margin-left: 10px;
+
+        a {
+          color: var.$brand-text-color;
+        }
+      }
+    }
+  }
+
+  .auth-button {
+
+    button.button {
+      width: 422px;
+      height: 51px;
+    }
+  }
+
+  .auth-link {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var.$second-text-color;
+
+    a {
+      text-decoration: none;
+      color: var.$brand-text-color;
+    }
+  }
+}

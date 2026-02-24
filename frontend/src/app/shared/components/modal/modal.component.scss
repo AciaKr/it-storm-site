@@ -1,0 +1,80 @@
+@use '../../../../assets/styles/variables' as var;
+@use '../../../../assets/styles/mixins' as mixins;
+
+.modal {
+  width: 727px;
+  height: 489px;
+  position: relative;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .modal-close {
+    position: absolute;
+    cursor: pointer;
+    top: 30px;
+    right: 30px;
+  }
+
+  .modal-title {
+    margin: 0 auto 20px auto;
+    max-width: 445px;
+  }
+
+  .modal-form {
+    max-width: 422px;
+
+    .modal-form-block {
+      .text-danger {
+        color: red;
+        font-size: 12px;
+        margin-bottom: 5px;
+      }
+    }
+
+    .modal-form-select,
+    .modal-form-input {
+      width: 422px;
+      margin-bottom: 5px;
+    }
+
+    .modal-form-select {
+      color: var.$brand-text-color;
+    }
+
+    .modal-form-error {
+      margin: 20px auto;
+      max-width: 435px;
+      color: red;
+    }
+  }
+
+  .modal-button {
+    width: 422px;
+    height: 51px;
+    padding: 15px;
+    margin-top: 35px;
+  }
+
+  .modal-thanks {
+    .modal-text {
+      max-width: 445px;
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 14px;
+      color: #1E1A2B;
+      margin-bottom: 5px;
+    }
+
+    .modal-button {
+      padding: 10px;
+      width: 73px;
+      height: 36px;
+      font-weight: 500;
+      font-size: 12px;
+    }
+  }
+}

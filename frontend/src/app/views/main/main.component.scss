@@ -1,0 +1,415 @@
+@use '../../../assets/styles/variables' as var;
+@use '../../../assets/styles/mixins' as mixins;
+
+
+.slides {
+  margin-bottom: 120px;
+
+  .container {
+    .slides-carousel {
+      position: relative;
+
+      .slides-arrow {
+        position: absolute;
+        top: calc(50% - 14px);
+        z-index: 10;
+
+        &.arrow-left {
+          left: 11px;
+        }
+
+        &.arrow-right {
+          right: 11px;
+        }
+      }
+
+      .slide {
+        position: relative;
+        background-position: right;
+        background-repeat: no-repeat;
+        height: 500px;
+        overflow: hidden;
+
+        &::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          display: block;
+          height: 1405px;
+          width: 1405px;
+          border-radius: 50%;
+          background-color: var.$background-color;
+          z-index: 1;
+          transform: translate(-50%, -50%);
+        }
+
+        .slide-content {
+          position: absolute;
+          top: 0;
+          left: 0;
+          z-index: 100;
+          padding-top: 100px;
+          padding-left: 80px;
+          max-width: 610px;
+
+          .slide-subtitle {
+            font-family: 'Montserrat', sans-serif ;
+            font-style: normal;
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 0.4em;
+            text-transform: uppercase;
+            color: var.$brand-text-color;
+          }
+
+          .slide-title {
+            font-family: 'Lora', serif;
+            font-style: normal;
+            font-weight: 400;
+            font-size: 50px;
+            line-height: 130%;
+            color: #FFFFFF;
+            padding-bottom: 20px;
+
+            span {
+              color: var.$brand-text-color;
+            }
+          }
+
+          .slide-text {
+            font-family: 'Montserrat', sans-serif ;
+            font-style: normal;
+            font-weight: 400;
+            font-size: 24px;
+            line-height: 130%;
+            color: #FFFFFF;
+            max-width: 456px;
+            padding-bottom: 30px;
+          }
+
+          .button-slide {
+            margin-top: 20px;
+            width: 163px;
+            height: 51px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.services {
+  margin-bottom: 120px;
+
+  .container {
+    .services-title {
+      margin-bottom: 40px;
+    }
+
+    .services-items {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 27px;
+
+      .service-card {
+        width: 290px;
+        height: 498px;
+        display: flex;
+        flex-direction: column;
+        font-family: 'Montserrat', sans-serif;
+        font-style: normal;
+
+        .service-card-image {
+          width: 291px;
+          height: 291px;
+          border-radius: 5px;
+          background-size: cover;
+          background-repeat: no-repeat;
+        }
+
+        .service-card-name {
+          font-weight: 500;
+          font-size: 20px;
+          color: var.$brand-text-color;
+          margin-top: 15px;
+          margin-bottom: 10px;
+          cursor: pointer;
+        }
+
+        .service-card-text {
+          font-weight: 400;
+          font-size: 14px;
+          margin-bottom: 15px;
+          flex: 1 0 auto;
+        }
+
+        .service-card-info {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          .service-card-price {
+            font-weight: 600;
+            font-size: 20px;
+            color: var.$brand-text-color;
+            margin-right: 15px;
+          }
+
+          .button-service-detail {
+            width: 163px;
+            height: 51px;
+            padding: 15px 33px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.about {
+  margin-bottom: 120px;
+
+  .container {
+    display: flex;
+    align-items: flex-start;
+    gap: 68px;
+
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 20px;
+
+      .about-text {
+        max-width: 633px;
+        font-family: 'Montserrat', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 130%;
+        color: #1E1A2B;
+
+        span {
+          font-weight: 500;
+        }
+      }
+
+      .about-advantages {
+        max-width: 703px;
+        margin-top: 15px;
+
+        .about-advantages-title {
+          @include mixins.head-lora-26;
+          margin: 0 0 20px 0;
+        }
+
+        .about-advantages-items {
+          display: grid;
+          grid-template-columns: repeat(2, 316px);
+          justify-content: space-between;
+          gap: 20px;
+
+          .about-advantages-item {
+            display: flex;
+            align-items: center;
+
+            .about-advantage-icon {
+              position: relative;
+              width: 40px;
+              height: 40px;
+              border-radius: 50%;
+              background: var.$background-color;
+              display: flex;
+              justify-content: center;
+
+              span {
+                position: absolute;
+                top: -19px;
+                font-family: 'Lora', serif;
+                font-style: normal;
+                font-weight: 500;
+                font-size: 50px;
+                line-height: 130%;
+                color: var.$brand-text-color;
+                z-index: 100;
+              }
+            }
+
+            .about-advantage-text {
+              width: 250px;
+              margin-left: 20px;
+              font-family: 'Montserrat', sans-serif;
+              font-style: normal;
+              font-weight: 400;
+              font-size: 14px;
+              line-height: 130%;
+              color: #1E1A2B;
+
+              span {
+                font-weight: 500;
+              }
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}
+
+.best-articles {
+  margin-bottom: 120px;
+
+  .container {
+
+    .best-articles-items {
+      display: grid;
+      grid-template-columns: repeat(4, 292px);
+      gap: 24px;
+      margin: 40px 0;
+    }
+
+    .best-articles-detail {
+      display: flex;
+      justify-content: flex-end;
+
+      .best-articles-detail-link {
+        text-decoration: none;
+
+        span {
+          font-family: 'Montserrat', sans-serif;
+          font-style: normal;
+          font-weight: 500;
+          font-size: 20px;
+          color: var.$brand-text-color;
+          margin-right: 14px;
+        }
+      }
+    }
+  }
+}
+
+.reviews {
+  margin-bottom: 120px;
+
+  .container {
+    .reviews-title {
+      margin-bottom: 20px;
+    }
+
+    .reviews-carousel {
+      position: relative;
+
+      .reviews-arrow {
+        position: absolute;
+        top: calc(50% - 9px);
+        z-index: 10;
+
+        &.arrow-left {
+          left: -25px;
+        }
+
+        &.arrow-right {
+          right: -25px;
+        }
+      }
+
+      .review-item {
+        width: 396px;
+        height: 267px;
+        padding: 30px;
+        box-sizing: border-box;
+        border: 2px solid var.$brand-text-color;
+        border-radius: 5px;
+        font-family: 'Montserrat', sans-serif;
+        font-style: normal;
+
+        .review-item-head {
+          display: flex;
+          align-items: center;
+
+          .review-item-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-position: center;
+            background-size: cover;
+            margin-right: 26px;
+          }
+
+          .review-item-name {
+            font-weight: 600;
+            font-size: 18px;
+            color: var.$brand-text-color;
+          }
+        }
+
+        .review-item-text {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 140%;
+          color: var.$second-text-color;
+          margin-top: 15px;
+        }
+      }
+    }
+  }
+}
+
+.contact {
+  margin-bottom: 120px;
+
+  .container {
+    display: flex;
+
+    .contact-map {
+      width: 607px;
+      height: 438px;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .contact-info {
+      margin-left: 26px;
+
+      .contact-block {
+        font-family: 'Montserrat', sans-serif;
+        font-style: normal;
+        margin-top: 20px;
+
+        .contact-block-title {
+          font-weight: 500;
+          font-size: 20px;
+          color: var.$brand-text-color;
+          margin-bottom: 10px;
+        }
+
+        .contact-block-text {
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 130%;
+          color: var.$second-text-color;
+          max-width: 500px;
+
+          a {
+            text-decoration: none;
+            color: var.$second-text-color;
+          }
+        }
+
+        .contact-block-social {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+
+          a {
+            text-decoration: none;
+          }
+        }
+      }
+    }
+  }
+}
